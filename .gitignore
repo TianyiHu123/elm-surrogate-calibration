@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Scientific outputs and local data are not source-controlled by default.
+data/
+outputs/
+artifacts/
+checkpoints/
+*.nc
+*.pkl
+*.pickle
+*.h5
+*.hdf5
