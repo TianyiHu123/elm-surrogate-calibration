@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elm-surrogate-calibration"
+version = "0.1.0"
+description = "Three-stage ELM surrogate development and parameter calibration"
+requires-python = ">=3.11,<3.12"
+readme = "README.md"
+license = { text = "Research project; licensing to be confirmed" }
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
